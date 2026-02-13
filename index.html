@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="/img/icon.png" type="image/x-icon">
+    <title>GEMBA</title>
+  </head>
+  <body onload="carregar()">
+    <div class="pag">
+        <img src="/img/Salmos 18_16.jpg" alt="Imagem de um mar azul junto com um versiculo bíblico"> 
+    </div>
+    <div class="container">
+      <h1>GEMBA DESAFIO</h1>
+      <form>
+        <input type="text" name="title" id="title" value="" placeholder="Digite uma tarefa..." />
+        <button class="btnSave" type="button" onClick="saveTask()">SALVAR</button>
+      </form>
+      <div id="taskList" className="taskList"></div>
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>

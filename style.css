@@ -1,0 +1,150 @@
+:root {
+    --primary-color: #001D39;
+    --secondary-color: #0A4174;
+    --tertiary-color: #49769F;
+    --quaternary-color: #4E8EA2;
+    --quinary-color: #6EA2B3;
+    --hexadecimal-color: #7BBDE8;
+    --sixth-color: #BDD8E9;
+} 
+
+* {
+    margin: 0;
+}
+
+body {
+    background-color: var(--secondary-color);
+    display: flex;
+    flex-direction: row;
+
+}
+
+.container {
+    background-color: white;
+    padding: 40px;
+    margin-top: 20px;
+    border-radius: 15px;
+    padding-top: 5px;
+    margin-left: 476px;
+    height: 88%;
+    width: 62.6%;
+    position: fixed;
+    scroll-behavior: smooth;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Vinque', cursive;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    color: var(--secondary-color);
+}
+
+input {
+    padding: 15px;
+    border-radius: 10px;
+    width: 71%;
+    border: none;
+    background-color: var(--hexadecimal-color);
+    color: var(--primary-color);    
+    align-items: center;
+    cursor: pointer;
+}
+
+input::placeholder {
+    color: var(--primary-color);
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 25px var(--hexadecimal-color);
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+input:focus::placeholder {
+    color: white;
+}
+
+.task {
+    background-color: var(--hexadecimal-color);
+    gap: 10px;
+    margin-bottom: 15px;
+    width: 225px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.task:hover {
+    box-shadow: 0 0 10px var(--primary-color);
+    transition: 0.3s ease;
+}
+
+.task:hover button{
+    background-color: var(--primary-color);
+    transition: 0.3s ease;
+}
+
+p {
+    color: var(--primary-color);
+    padding: 10px;
+    border-radius: 40px;
+    width: 205px;
+    margin: 5px;
+}
+
+button {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 11.5px;
+    border: none;
+    border-radius: 40px; 
+    width: 225px;
+    cursor: pointer;
+}
+
+#taskList {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+    width: 100%;
+    flex-wrap: wrap;
+    margin-bottom: -30px;
+}
+
+.btnSave {
+    padding: 15px;
+    position: block;
+    margin-left: 5px;
+    border-radius: 10px;
+}
+
+.btnSave:hover {
+    background-color: var(--hexadecimal-color);
+    transition: 0.3s ease;
+}
+
+.btnSave:hover {
+    outline: none;
+    box-shadow: 0 0 5px var(--secondary-color);
+    background-color: var(--hexadecimal-color);
+    color: white;
+}
+
+.pag {
+    height: 100%;
+    width: 30%;
+    position: absolute;
+    align-items: end;
+    left: 0;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin-bottom: -10px;
+}
