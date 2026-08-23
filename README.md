@@ -1,6 +1,6 @@
 # ToDo - Gemba
 
-Desafio técnico desenvolvido como parte de um processo seletivo: uma aplicação de lista de tarefas com foco em boas práticas, organização de código e clareza na solução.
+Desafio técnico desenvolvido como parte de um processo seletivo: uma aplicação de lista de tarefas com foco em boas práticas, organização de código e clareza na solução. Decisões de implementação documentadas em `questionario.md`.
 
 ## Tecnologias
 
@@ -17,8 +17,4 @@ Desafio técnico desenvolvido como parte de um processo seletivo: uma aplicaçã
 
 ## Deploy
 
-[GEMBA](https://radiant-sprite-cfe109.netlify.app/)
-
-## Sobre
-
-Projeto desenvolvido como desafio técnico em um processo seletivo, com explicações detalhadas das decisões de implementação disponíveis no arquivo `questionario.md`.
+[Acessar o site](https://radiant-sprite-cfe109.netlify.app/)
